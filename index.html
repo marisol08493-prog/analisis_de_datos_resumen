@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Recorrido didáctico por cuatro proyectos de análisis de datos y desarrollo web.">
+  <title>Explora el análisis de datos | Portafolio académico</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">PORTAFOLIO ACADÉMICO · SEMANAS 01–16</p>
+      <h1>Explora el análisis de datos</h1>
+      <p class="hero-copy">Cuatro proyectos explicados paso a paso: desde automatizar ventas y limpiar datos hasta visualizar información territorial y crear una experiencia web de marca.</p>
+      <div class="hero-meta">
+        <span>Aprende a tu ritmo</span><span>·</span><span>Ejemplos interactivos</span><span>·</span><span>HTML, CSS y JavaScript</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="tabs" aria-label="Secciones del contenido" role="tablist">
+      <button class="tab active" id="tab-inicio" role="tab" aria-selected="true" aria-controls="panel-inicio" data-tab="inicio">Inicio</button>
+      <button class="tab" id="tab-ventas" role="tab" aria-selected="false" aria-controls="panel-ventas" data-tab="ventas">01–04 · Ventas</button>
+      <button class="tab" id="tab-limpieza" role="tab" aria-selected="false" aria-controls="panel-limpieza" data-tab="limpieza">05–08 · Limpieza</button>
+      <button class="tab" id="tab-territorio" role="tab" aria-selected="false" aria-controls="panel-territorio" data-tab="territorio">09–12 · Territorio</button>
+      <button class="tab" id="tab-pepsi" role="tab" aria-selected="false" aria-controls="panel-pepsi" data-tab="pepsi">13–16 · Pepsi</button>
+    </nav>
+
+    <section class="tab-panel active" id="panel-inicio" role="tabpanel" aria-labelledby="tab-inicio">
+      <div class="section-heading">
+        <p class="eyebrow">BIENVENIDA</p>
+        <h2>Un recorrido por cuatro formas de trabajar con datos</h2>
+        <p>Selecciona una pestaña para conocer el objetivo, los conceptos, las herramientas y los resultados de cada proyecto.</p>
+      </div>
+      <div class="overview-grid">
+        <article class="overview-card accent-blue"><span class="number">01</span><h3>Automatización de ventas</h3><p>Registra clientes, calcula descuentos e IGV y genera un reporte consolidado.</p><button class="text-button" data-go="ventas">Explorar proyecto →</button></article>
+        <article class="overview-card accent-green"><span class="number">02</span><h3>Limpieza de datos</h3><p>Depura una base de empleados eliminando duplicados y filas con datos esenciales faltantes.</p><button class="text-button" data-go="limpieza">Explorar proyecto →</button></article>
+        <article class="overview-card accent-orange"><span class="number">03</span><h3>Análisis territorial</h3><p>Presenta estadísticas descriptivas y explora datos resumidos sobre el uso de la tierra en Perú.</p><button class="text-button" data-go="territorio">Explorar proyecto →</button></article>
+        <article class="overview-card accent-purple"><span class="number">04</span><h3>Experiencia de marca Pepsi</h3><p>Combina identidad visual, catálogo, filtros y funciones de interacción en una web.</p><button class="text-button" data-go="pepsi">Explorar proyecto →</button></article>
+      </div>
+      <div class="learning-note"><strong>¿Cómo usar esta página?</strong><p>Lee cada explicación y prueba los pequeños ejemplos. Los simuladores son didácticos: ilustran la lógica descrita en el informe y no se conectan a bases de datos ni realizan transacciones reales.</p></div>
+    </section>
+
+    <section class="tab-panel" id="panel-ventas" role="tabpanel" aria-labelledby="tab-ventas" hidden>
+      <div class="section-heading"><p class="eyebrow">SEMANA 01 A LA 04</p><h2>Sistema de registro y cálculo de ventas</h2><p>Un programa en Python simula el proceso de venta de una tienda para cinco clientes.</p></div>
+      <div class="stats-grid">
+        <div class="stat-card"><span>Clientes atendidos</span><strong>5</strong></div>
+        <div class="stat-card"><span>Total vendido observado</span><strong>S/ 59,728.65</strong></div>
+        <div class="stat-card"><span>Promedio de ventas</span><strong>S/ 11,945.73</strong></div>
+        <div class="stat-card"><span>Compra original más alta</span><strong>Mario</strong></div>
+      </div>
+      <div class="content-grid">
+        <article class="content-card">
+          <h3>¿Cómo funciona?</h3>
+          <ol class="steps">
+            <li><b>Solicitar datos:</b> nombre, DNI y monto de compra.</li>
+            <li><b>Calcular descuento:</b> según el importe de la compra.</li>
+            <li><b>Calcular IGV:</b> aplicar 18 % al monto después del descuento.</li>
+            <li><b>Emitir comprobante:</b> mostrar el total a pagar.</li>
+            <li><b>Consolidar:</b> acumular ventas y calcular el reporte final.</li>
+          </ol>
+        </article>
+        <article class="content-card">
+          <h3>Conceptos de programación</h3>
+          <div class="concept-list">
+            <p><b>Variables</b><span>Almacenan nombre, DNI, monto, descuento, IGV y total.</span></p>
+            <p><b>Función</b><span><code>calcular_total(monto)</code> reutiliza los cálculos de una venta.</span></p>
+            <p><b>Condicionales</b><span>Eligen el porcentaje de descuento.</span></p>
+            <p><b>Bucle for</b><span>Repite el registro para cinco clientes.</span></p>
+            <p><b>Acumulador</b><span>Conserva la suma progresiva de las ventas.</span></p>
+          </div>
+        </article>
+      </div>
+      <article class="content-card">
+        <div class="card-title-row"><div><p class="eyebrow">PRUEBA INTERACTIVA</p><h3>Calcula una venta</h3></div><span class="pill">Simulador</span></div>
+        <p class="muted">Escribe un monto y observa cómo se aplica la regla de descuento y el IGV.</p>
+        <div class="calculator">
+          <label for="purchaseAmount">Monto de compra (S/)</label>
+          <div class="input-row"><input id="purchaseAmount" type="number" min="0" step="0.01" value="1548"><button class="primary-button" id="calculateSale">Calcular</button></div>
+          <p class="hint">S/ 500 o más: 15 % · Desde S/ 300 y menos de S/ 500: 10 % · Menos de S/ 300: 0 %.</p>
+          <div class="receipt" id="saleResult" aria-live="polite">
+            <div><span>Compra original</span><strong>S/ 1,548.00</strong></div>
+            <div><span>Descuento (15 %)</span><strong>− S/ 232.20</strong></div>
+            <div><span>Monto afecto</span><strong>S/ 1,315.80</strong></div>
+            <div><span>IGV (18 %)</span><strong>S/ 236.84</strong></div>
+            <div class="receipt-total"><span>Total a pagar</span><strong>S/ 1,552.64</strong></div>
+          </div>
+        </div>
+      </article>
+      <div class="learning-note"><strong>Herramientas del proyecto</strong><p>Python 3.12, Visual Studio Code y terminal PowerShell. El informe indica que no se observan librerías externas en el código entregado.</p></div>
+    </section>
+
+    <section class="tab-panel" id="panel-limpieza" role="tabpanel" aria-labelledby="tab-limpieza" hidden>
+      <div class="section-heading"><p class="eyebrow">SEMANA 05 A LA 08</p><h2>Limpieza y preparación de una base de datos</h2><p>El objetivo es transformar una hoja Excel de empleados en una tabla más consistente y utilizable para reportes posteriores.</p></div>
+      <div class="stats-grid">
+        <div class="stat-card"><span>Registros iniciales</span><strong>1,405</strong></div>
+        <div class="stat-card"><span>Duplicados retirados</span><strong>3</strong></div>
+        <div class="stat-card"><span>Filas con nulos esenciales retiradas</span><strong>13</strong></div>
+        <div class="stat-card"><span>Registros finales</span><strong>1,389</strong></div>
+      </div>
+      <article class="content-card">
+        <h3>El proceso de depuración, paso a paso</h3>
+        <div class="pipeline">
+          <div class="pipeline-step"><span class="pipeline-index">1</span><div><b>Cargar e inspeccionar</b><p>Leer <code>empleados_compañia.xlsx</code> en un DataFrame llamado <code>registro</code>.</p></div><strong>1,405 filas</strong></div>
+          <div class="pipeline-step"><span class="pipeline-index">2</span><div><b>Eliminar duplicados</b><p>Aplicar <code>drop_duplicates()</code> para conservar una sola aparición de cada fila repetida.</p></div><strong>1,402 filas</strong></div>
+          <div class="pipeline-step"><span class="pipeline-index">3</span><div><b>Tratar valores nulos</b><p>Eliminar filas sin código, nombre, departamento, salario o fecha de ingreso.</p></div><strong>1,389 filas</strong></div>
+          <div class="pipeline-step"><span class="pipeline-index">4</span><div><b>Estandarizar</b><p>Convertir salario a decimal, fecha_ingreso a fecha y normalizar nombres.</p></div><strong>7 columnas</strong></div>
+          <div class="pipeline-step"><span class="pipeline-index">5</span><div><b>Exportar</b><p>Guardar el conjunto procesado como <code>datos_limpios_compania.xlsx</code>.</p></div><strong>Excel limpio</strong></div>
+        </div>
+      </article>
+      <div class="content-grid">
+        <article class="content-card"><h3>Conceptos clave</h3><div class="concept-list">
+          <p><b>DataFrame</b><span>Tabla de pandas organizada en filas y columnas.</span></p>
+          <p><b>Duplicados</b><span>Filas repetidas que pueden distorsionar conteos.</span></p>
+          <p><b>Valores nulos</b><span>Celdas sin información; se revisan los campos esenciales.</span></p>
+          <p><b>Estandarización</b><span>Unificar tipos y formatos de los datos.</span></p>
+        </div></article>
+        <article class="content-card"><h3>Herramientas utilizadas</h3><ul class="plain-list"><li><b>Python:</b> lenguaje de programación.</li><li><b>Google Colab:</b> entorno de ejecución.</li><li><b>Google Drive:</b> acceso al archivo Excel.</li><li><b>pandas:</b> lectura, transformación y exportación.</li><li><b>NumPy:</b> importada para operaciones numéricas; no se observa una aplicación directa en los pasos mostrados.</li></ul></article>
+      </div>
+      <article class="content-card">
+        <div class="card-title-row"><div><p class="eyebrow">VISUALIZA EL CAMBIO</p><h3>¿Cuántos registros quedan?</h3></div><span class="pill">1,405 → 1,389</span></div>
+        <div class="bar-comparison">
+          <div class="bar-line"><span>Inicial</span><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div><b>1,405</b></div>
+          <div class="bar-line"><span>Final</span><div class="bar-track"><div class="bar-fill final" style="width:98.86%"></div></div><b>1,389</b></div>
+        </div>
+        <p class="hint">Se retiraron 16 filas en total: 3 duplicadas y 13 con información esencial faltante.</p>
+      </article>
+    </section>
+
+    <section class="tab-panel" id="panel-territorio" role="tabpanel" aria-labelledby="tab-territorio" hidden>
+      <div class="section-heading"><p class="eyebrow">SEMANA 09 A LA 12</p><h2>Territorio Vivo: análisis y visualización territorial</h2><p>Una página web presenta información descriptiva sobre el uso y la superficie de la tierra en el Perú, correspondiente al año 2025.</p></div>
+      <div class="stats-grid">
+        <div class="stat-card"><span>Registros</span><strong>424,338</strong></div>
+        <div class="stat-card"><span>Variables</span><strong>43</strong></div>
+        <div class="stat-card"><span>Mediana de superficie</span><strong>0.100 ha</strong></div>
+        <div class="stat-card"><span>Promedio de superficie</span><strong>2.361 ha</strong></div>
+      </div>
+      <div class="content-grid">
+        <article class="content-card"><h3>¿Qué permite explorar?</h3><ul class="plain-list"><li>Comparar el número de registros por departamento.</li><li>Identificar los usos de tierra más frecuentes.</li><li>Observar la suma directa de superficie por categoría.</li><li>Explorar los registros por código de región.</li><li>Consultar un mapa con marcadores departamentales referenciales.</li></ul></article>
+        <article class="content-card"><h3>Fundamentos aplicados</h3><div class="concept-list">
+          <p><b>Estadística descriptiva</b><span>Resume datos con medidas, tablas y gráficos.</span></p>
+          <p><b>EDA</b><span>Explora patrones, concentraciones y diferencias.</span></p>
+          <p><b>Visualización</b><span>Representa datos mediante barras y gráficos de dona.</span></p>
+          <p><b>SIG y cartografía web</b><span>Relaciona información con ubicaciones geográficas.</span></p>
+        </div></article>
+      </div>
+      <article class="content-card">
+        <h3>Algunos resultados destacados</h3>
+        <p class="muted">Los diez departamentos principales aparecen en el proyecto original. El informe destaca los tres primeros:</p>
+        <div class="ranking">
+          <div class="rank-row"><span class="rank">1</span><span>Cajamarca</span><div class="rank-track"><i style="width:100%"></i></div><b>38,870</b></div>
+          <div class="rank-row"><span class="rank">2</span><span>Áncash</span><div class="rank-track"><i style="width:94.96%"></i></div><b>36,910</b></div>
+          <div class="rank-row"><span class="rank">3</span><span>Puno</span><div class="rank-track"><i style="width:92.63%"></i></div><b>36,006</b></div>
+        </div>
+        <p class="hint">Estos valores son conteos de registros, no hectáreas ni cantidad de productores únicos.</p>
+      </article>
+      <article class="content-card">
+        <h3>Distribución de registros por región</h3>
+        <div class="region-bars">
+          <div><span>Región 1</span><b>102,653</b><div class="bar-track"><div class="bar-fill" style="width:39.87%"></div></div></div>
+          <div><span>Región 2</span><b>257,498</b><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div></div>
+          <div><span>Región 3</span><b>64,187</b><div class="bar-track"><div class="bar-fill" style="width:24.93%"></div></div></div>
+        </div>
+      </article>
+      <div class="learning-note warning"><strong>Importante: límites de interpretación</strong><p>Los 424,338 elementos son registros, no necesariamente productores únicos. La suma directa de <code>P117_SUP_ha</code> no equivale necesariamente al total de hectáreas del país ni a una estimación oficial ponderada. Los marcadores del mapa representan capitales departamentales aproximadas, no las coordenadas de cada parcela. El informe recomienda verificar el diccionario de variables y el uso de <code>FACTOR_SUPERFICIE</code>.</p></div>
+      <article class="content-card"><h3>Herramientas web</h3><div class="tool-chips"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Chart.js 4.4.1</span><span>Leaflet 1.9.4</span><span>OpenStreetMap</span><span>Google Fonts</span></div><p class="hint">El resumen de datos está incorporado en el objeto JavaScript <code>DATA</code>; el ZIP descrito no incluye el CSV original.</p></article>
+    </section>
+
+    <section class="tab-panel" id="panel-pepsi" role="tabpanel" aria-labelledby="tab-pepsi" hidden>
+      <div class="section-heading"><p class="eyebrow">SEMANA 13 A LA 16</p><h2>Pepsi: identidad de marca y experiencia web</h2><p>Dos materiales complementarios: una guía para mejorar diapositivas y una web interactiva inspirada en una tienda de marca.</p></div>
+      <div class="content-grid">
+        <article class="content-card"><span class="pill">Archivo 1</span><h3>Guía de presentación</h3><p>Propone organizar la información sin cambiar los temas: portada, identidad visual, historia, evolución de logotipos, productos, mercado, estrategia y cierre.</p><ul class="plain-list"><li>Jerarquía visual y legibilidad.</li><li>Consistencia de colores y tipografía.</li><li>Línea de tiempo para la historia.</li><li>Tarjetas para presentar productos.</li><li>Revisión final de textos e imágenes.</li></ul></article>
+        <article class="content-card"><span class="pill">Archivo 2</span><h3>Pepsi Store & Brand Experience</h3><p>La página contiene catálogo, historia, logotipos, personalidad, marketing y análisis estratégico.</p><ul class="plain-list"><li>Cuatro productos en el catálogo.</li><li>Filtros y búsqueda.</li><li>Línea de tiempo: 1893, 1898, 1965 y 2023.</li><li>Carrito y ventanas modales.</li><li>Interacción mediante JavaScript.</li></ul></article>
+      </div>
+      <article class="content-card">
+        <h3>Enfoques identificados en los materiales</h3>
+        <div class="concept-grid">
+          <div><b>Branding</b><p>Historia, personalidad, símbolos y posicionamiento de marca.</p></div>
+          <div><b>Comunicación visual</b><p>Jerarquía, contraste, alineación, proximidad y síntesis.</p></div>
+          <div><b>Marketing</b><p>Portafolio, publicidad, innovación y competencia.</p></div>
+          <div><b>UX/UI</b><p>Navegación clara, filtros, tarjetas y carrito.</p></div>
+          <div><b>Desarrollo por capas</b><p>Separar estructura, presentación y lógica.</p></div>
+          <div><b>Interactividad</b><p>Responder a clics, búsquedas y selecciones.</p></div>
+        </div>
+      </article>
+      <article class="content-card">
+        <div class="card-title-row"><div><p class="eyebrow">EJEMPLO INTERACTIVO</p><h3>Filtra un catálogo de demostración</h3></div><span class="pill">Muestra conceptual</span></div>
+        <div class="filter-row" role="group" aria-label="Filtrar productos"><button class="filter active" data-filter="todos">Todos</button><button class="filter" data-filter="clasica">Clásica</button><button class="filter" data-filter="sin-azucar">Sin azúcar / Diet</button></div>
+        <div class="product-grid" id="productGrid">
+          <div class="product-demo" data-category="clasica"><span class="can blue-can">P</span><b>Pepsi Clásica</b><small>Sabor original</small></div>
+          <div class="product-demo" data-category="sin-azucar"><span class="can black-can">P</span><b>Pepsi Zero Sugar</b><small>Sin azúcar</small></div>
+          <div class="product-demo" data-category="sin-azucar"><span class="can silver-can">P</span><b>Diet Pepsi</b><small>Versión diet</small></div>
+          <div class="product-demo" data-category="clasica"><span class="can cherry-can">P</span><b>Pepsi Wild Cherry</b><small>Variante cereza</small></div>
+        </div>
+        <p class="hint" id="filterMessage" aria-live="polite">Se muestran los cuatro productos de demostración.</p>
+      </article>
+      <div class="learning-note"><strong>Relación entre los dos archivos</strong><p>La guía propone cómo comunicar la información en diapositivas; la web convierte varios de esos mismos temas en una experiencia navegable e interactiva. El informe no identifica una teoría académica única citada expresamente.</p></div>
+    </section>
+
+    <footer class="footer"><span>Material didáctico basado en el resumen académico proporcionado.</span><span>Portafolio de análisis de datos</span></footer>
+  </main>
+</body>
+</html>
